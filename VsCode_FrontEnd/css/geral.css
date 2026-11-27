@@ -46,7 +46,7 @@ header {
 
     /*Imagem de fundo do header*/
     background: url(../imagens/Fundos/Folha_Caderno.jpg) repeat-x center right;
-    background-size: clamp(1356px, 100vw, 4062px) 772px;
+    background-size: 100vw 772px;
 
     /*Máscara de Recorte*/
     -webkit-mask-image: linear-gradient(#000, #000), url(../imagens/Bordas/Papel_Rasgado.png);
@@ -81,6 +81,39 @@ header {
     pointer-events: none;
 }*/
 
+#header_menu {
+    width: 45%;
+    height: 100%;
+
+    /*border: 2px solid rgb(0, 255, 0);*/
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-left: 8%;
+    
+}
+
+#header_menu > #button_biblioteca {
+    width: 65px;
+    height: 65px;
+
+    border: 2px solid var(--cor-fundo-claro);
+    border-radius: 100%;
+
+    background: url(../imagens/Fundos/biblioteca.avif) no-repeat center center scroll;
+    background-size: cover;
+
+    margin-left: 5%;
+
+    transform-origin: center;
+}
+
+#header_menu > #button_biblioteca:hover {
+    transform: scale(1.1);
+}
+
 #header_perfil {
     width: 45%;
     height: 100%;
@@ -91,8 +124,7 @@ header {
     align-items: center;
     justify-content: space-between;
 
-    margin-left: auto;
-    margin-right: 15%;
+    margin-right: 8%;
 }
 
 #header_perfil > #utilizador_nome {
@@ -122,6 +154,12 @@ header {
     background: url(../imagens/perfis/Conta_sem_perfile.jpg) no-repeat center center scroll;
     background-size: cover;
 
-    margin-left: 1%;
+    margin-left: 3%;
     margin-right: 5%;
+
+    transform-origin: center;
+}
+
+#header_perfil > #header_imagem_perfil:hover {
+    transform: scale(1.1);
 }
