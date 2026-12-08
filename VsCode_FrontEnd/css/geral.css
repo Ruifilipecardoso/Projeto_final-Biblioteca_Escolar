@@ -8,9 +8,10 @@
     --cor-cinza-escuro: rgb(162, 162, 162);
     --cor-azul-claro: rgb(225, 244, 251);
     --cor-preto: black;
-    --cor-fundo: #7c3f02;
-    --cor-fundo-claro: #bb6611;
-    --cor-fundo-claríssimo: #e68d07;
+    --cor-fundo-escuro: #7c3f02;
+    --cor-fundo: #bb6611;
+    --cor-fundo-claro: #e68d07;
+    --cor-fundo-claríssimo: #faebd6;
     --cor-sombra: rgba(0, 0, 0, 0.5);
     --cor-texto: black;
     --cor-erro: #e74c3c;
@@ -96,22 +97,54 @@ header {
 }
 
 #header_menu > #button_biblioteca {
-    width: 65px;
+    width: 100px;
     height: 65px;
 
-    border: 2px solid var(--cor-fundo-claro);
-    border-radius: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 
-    background: url(../imagens/Fundos/biblioteca.avif) no-repeat center center scroll;
-    background-size: cover;
+
+    background-color: var(--cor-fundo-claríssimo);
+
+
+    border: 2px solid var(--cor-fundo-claro);
+    border-radius: 10%;
+
+    cursor: pointer;
 
     margin-left: 5%;
 
     transform-origin: center;
 }
 
+#header_menu #livro_animação {
+    width: 75.29px;
+    height: 80px;
+
+    background-image: url('../imagens/Animações/Livro.png');
+    background-repeat: no-repeat;
+    background-size: 752.93px 80px;
+
+    animation: fechar_livro 0.45s steps(9) forwards;
+}
+
 #header_menu > #button_biblioteca:hover {
     transform: scale(1.1);
+}
+
+#header_menu > #button_biblioteca:hover > #livro_animação {
+     animation: abrir_livro 0.45s steps(9) forwards;
+}
+
+@keyframes abrir_livro {
+    from {background-position: 0px 0px;}
+    to {background-position: -677.64px 0px;}
+}
+
+@keyframes fechar_livro {
+    from {background-position: -677.64px 0px;}
+    to {background-position: 0px 0px;}
 }
 
 #header_perfil {
